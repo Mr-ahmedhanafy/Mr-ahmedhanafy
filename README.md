@@ -6,7 +6,7 @@
 - Capstone context: foundational data layer for the Enterprise Logistics & AI Automation Platform (future ERP/TMS/TOS integration and governed RAG/agent workflows).
 
 ## DB Fiddle & Evidence Reference
-- DB Fiddle session: https://dbfiddle.dev/postgres?checkpoint=1797193783
+- DB Fiddle session: (https://dbfiddle.dev/postgres?checkpoint=1797371021)
 - Editor check: VS Code Web (`vscode.dev`) with `README.md` opened in browser.
 - Sanitized test outputs captured for happy-path `INSERT` + `JOIN` and negative constraint checks (`FK`, `UNIQUE`, `NOT NULL`).
 
